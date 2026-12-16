@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tonnamdev — Web Developer</title>
+  <meta name="claude:search" content="Landing page for a freelance web developer brand named tonnamdev, written in Thai. Dark theme with blue-green gradient accents, a hero with typing headline and counters, services cards, filterable portfolio, skills list and a contact form. Similar to a developer portfolio or agency homepage.">
+  <meta name="description" content="tonnamdev รับทำเว็บไซต์ เว็บแอป และ UI ที่เร็ว สวย ใช้งานง่าย">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">&lt;tonnam<span>dev</span>/&gt;</a>
+      <button class="menu-btn" id="menuBtn" aria-label="เปิดเมนู" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">บริการ</a>
+        <a href="#work">ผลงาน</a>
+        <a href="#about">เกี่ยวกับ</a>
+        <a href="#contact" class="btn btn-small">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <p class="eyebrow mono">// สวัสดีครับ ผม Tonnam</p>
+        <h1>สร้างเว็บที่<span class="gradient" id="typed">เร็ว</span><span class="caret">|</span><br>และใช้งานได้จริง</h1>
+        <p class="lead">tonnamdev ออกแบบและพัฒนาเว็บไซต์ เว็บแอป และ landing page ด้วยโค้ดที่สะอาด โหลดไว และดูดีทุกหน้าจอ</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn">เริ่มโปรเจกต์</a>
+          <a href="#work" class="btn btn-ghost">ดูผลงาน</a>
+        </div>
+        <ul class="stats">
+          <li><strong class="count" data-target="30">0</strong><span>+ โปรเจกต์</span></li>
+          <li><strong class="count" data-target="20">0</strong><span>+ ลูกค้า</span></li>
+          <li><strong class="count" data-target="3">0</strong><span>+ ปีประสบการณ์</span></li>
+        </ul>
+      </div>
+      <div class="glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title reveal">บริการ</h2>
+        <div class="grid">
+          <article class="card reveal">
+            <div class="icon mono">01</div>
+            <h3>Landing Page</h3>
+            <p>หน้าเว็บขายของหรือแนะนำแบรนด์ ออกแบบให้คนอ่านแล้วอยากกดปุ่ม</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon mono">02</div>
+            <h3>Web Application</h3>
+            <p>ระบบหลังบ้าน แดชบอร์ด หรือเครื่องมือภายในองค์กร ตามที่ธุรกิจต้องใช้</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon mono">03</div>
+            <h3>UI / Responsive</h3>
+            <p>ปรับเว็บเดิมให้สวยขึ้น เร็วขึ้น และแสดงผลดีทั้งมือถือและคอมพิวเตอร์</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="work">
+      <div class="container">
+        <h2 class="section-title reveal">ผลงานล่าสุด</h2>
+        <div class="filters reveal" role="tablist">
+          <button class="chip active" data-filter="all">ทั้งหมด</button>
+          <button class="chip" data-filter="web">เว็บไซต์</button>
+          <button class="chip" data-filter="app">เว็บแอป</button>
+        </div>
+        <div class="grid work-grid">
+          <article class="work reveal" data-cat="web">
+            <div class="thumb t1"></div>
+            <div class="work-body"><h3>ร้านกาแฟ Brew&amp;Co</h3><p>Landing page + ระบบจองโต๊ะ</p></div>
+          </article>
+          <article class="work reveal" data-cat="app">
+            <div class="thumb t2"></div>
+            <div class="work-body"><h3>Stockly Dashboard</h3><p>ระบบจัดการสต็อกสินค้า</p></div>
+          </article>
+          <article class="work reveal" data-cat="web">
+            <div class="thumb t3"></div>
+            <div class="work-body"><h3>FitZone Gym</h3><p>เว็บไซต์ฟิตเนส พร้อมตารางคลาส</p></div>
+          </article>
+          <article class="work reveal" data-cat="app">
+            <div class="thumb t4"></div>
+            <div class="work-body"><h3>TaskFlow</h3><p>แอปจัดการงานสำหรับทีม</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="reveal">
+          <h2 class="section-title">เกี่ยวกับ tonnamdev</h2>
+          <p>ผมเป็นนักพัฒนาเว็บที่ชอบทำของให้ใช้ง่าย เริ่มจากฟังว่าลูกค้าต้องการอะไร แล้วค่อยเลือกเครื่องมือที่เหมาะ ไม่ใช่กลับกัน</p>
+          <p>งานทุกชิ้นส่งพร้อมโค้ดที่อ่านเข้าใจ และดูแลต่อหลังส่งมอบ</p>
+        </div>
+        <ul class="skills reveal">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li>
+          <li>React</li><li>Node.js</li><li>Tailwind</li><li>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="container contact">
+        <h2 class="section-title reveal">มีไอเดียอยู่ในใจ? คุยกันได้</h2>
+        <form class="form reveal" id="contactForm" novalidate>
+          <label>ชื่อ<input type="text" name="name" required></label>
+          <label>อีเมล<input type="email" name="email" required></label>
+          <label>รายละเอียดงาน<textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="btn">ส่งข้อความ</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="mono">&lt;tonnam<span>dev</span>/&gt;</span>
+      <span>© <span id="year"></span> tonnamdev. All rights reserved.</span>
+      <a href="#home" class="to-top" aria-label="กลับขึ้นด้านบน">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
